@@ -107,6 +107,15 @@ validates your real `config.toml`. Back the file up before experimenting rather
 than validating a throwaway copy; a copy will report `config: ok` even when it
 contains obvious garbage.
 
+## More Herdr tools
+
+- [worktree-fleet](https://github.com/hasuwini77/worktree-fleet) — parallel agent builds in git worktrees, with a live fleet board
+- [herdr-follow-cwd](https://github.com/hasuwini77/herdr-follow-cwd) — workspace labels follow the directory your panes live in
+- [herdr-spinner](https://github.com/hasuwini77/herdr-spinner) — animated spinner for panes in the working state
+- [herdr-quest](https://github.com/hasuwini77/herdr-quest) — your agents as an RPG party in the terminal
+- [herdr-lagom](https://github.com/hasuwini77/herdr-lagom) — layout and six WCAG-checked themes
+- [herdr-inside](https://github.com/hasuwini77/herdr-inside) — how Herdr works, read from its source
+
 ## License
 
 MIT © 2026 Edwin (hasuwini77)
